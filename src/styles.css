@@ -3772,3 +3772,28 @@ main#top[data-theme="light"] .hero-speech-bubble::after {
 @media (prefers-reduced-motion: reduce) {
   .hero-speech-bubble { transition: none; }
 }
+
+/* Final mobile-only override: lower and compact the resume bubble. */
+@media (max-width: 760px) {
+  .hero.home-hero .hero-speech-bubble {
+    left: 50%;
+    top: 42%;
+    max-width: 132px;
+    padding: 7px 8px 8px;
+    gap: 2px;
+    border-radius: 14px 14px 14px 6px;
+  }
+  .hero.home-hero .hero-speech-bubble span {
+    font-size: 6px;
+    letter-spacing: .04em;
+  }
+  .hero.home-hero .hero-speech-bubble strong {
+    font-size: 7px;
+    letter-spacing: .035em;
+  }
+  .hero.home-hero .hero-speech-bubble::after {
+    bottom: -6px;
+    width: 10px;
+    height: 10px;
+  }
+}
